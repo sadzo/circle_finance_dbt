@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "circle_finance"."main"."revenue" (date date,customer_id text,amount integer)
+  ;
+    -- dbt seed --
+    
+          COPY "circle_finance"."main"."revenue" FROM '/Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/data/revenue.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

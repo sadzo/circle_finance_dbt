@@ -1,0 +1,454 @@
+[0m01:03:02.216634 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1068df390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1068e42d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1068faed0>]}
+
+
+============================== 01:03:02.222348 | 2c2ea374-c27c-4912-90b1-2e3ac9c2ecc1 ==============================
+[0m01:03:02.222348 [info ] [MainThread]: Running with dbt=1.10.15
+[0m01:03:02.223086 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt seed', 'quiet': 'False', 'empty': 'None', 'indirect_selection': 'eager', 'warn_error': 'None', 'log_cache_events': 'False', 'log_format': 'default', 'use_colors': 'True', 'profiles_dir': '/Users/sadzida/.dbt', 'version_check': 'True', 'write_json': 'True', 'use_experimental_parser': 'False', 'printer_width': '80', 'debug': 'False', 'partial_parse': 'True', 'fail_fast': 'False', 'cache_selected_only': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'target_path': 'None', 'log_path': '/Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/logs'}
+[0m01:03:02.565095 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2c2ea374-c27c-4912-90b1-2e3ac9c2ecc1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106946a50>]}
+[0m01:03:02.622443 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2c2ea374-c27c-4912-90b1-2e3ac9c2ecc1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103d34550>]}
+[0m01:03:02.627143 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m01:03:02.790466 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m01:03:02.791475 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m01:03:02.791963 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '2c2ea374-c27c-4912-90b1-2e3ac9c2ecc1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10693d6d0>]}
+[0m01:03:03.874243 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.circle_finance_dbt.stg_revenue' (models/staging/stg_revenue.sql) depends on a node named 'revenue' which was not found
+[0m01:03:03.910972 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_success": false, "command_wall_clock_time": 1.7827091, "process_in_blocks": "0", "process_kernel_time": 0.537507, "process_mem_max_rss": "124424192", "process_out_blocks": "0", "process_user_time": 2.924562}
+[0m01:03:03.911691 [debug] [MainThread]: Command `dbt seed` failed at 01:03:03.911550 after 1.78 seconds
+[0m01:03:03.912113 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1068fa650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106874350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10701fc10>]}
+[0m01:03:03.912447 [debug] [MainThread]: Flushing usage events
+[0m01:03:04.982096 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:04:37.862654 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111ba79d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111bc2090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111bc2c10>]}
+
+
+============================== 01:04:37.868990 | fae75724-1b22-4326-a377-cf25958382c4 ==============================
+[0m01:04:37.868990 [info ] [MainThread]: Running with dbt=1.10.15
+[0m01:04:37.869753 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '/Users/sadzida/.dbt', 'invocation_command': 'dbt seed', 'target_path': 'None', 'indirect_selection': 'eager', 'quiet': 'False', 'log_path': '/Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/logs', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'introspect': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'printer_width': '80', 'empty': 'None', 'use_experimental_parser': 'False', 'use_colors': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'version_check': 'True', 'write_json': 'True'}
+[0m01:04:38.207722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'fae75724-1b22-4326-a377-cf25958382c4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111c04950>]}
+[0m01:04:38.270406 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'fae75724-1b22-4326-a377-cf25958382c4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f0ac050>]}
+[0m01:04:38.273856 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m01:04:38.411908 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m01:04:38.412878 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m01:04:38.413276 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'fae75724-1b22-4326-a377-cf25958382c4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111e4a0d0>]}
+[0m01:04:39.500673 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.circle_finance_dbt.stg_revenue' (models/staging/stg_revenue.sql) depends on a node named 'revenue' which was not found
+[0m01:04:39.505145 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_success": false, "command_wall_clock_time": 1.7290351, "process_in_blocks": "0", "process_kernel_time": 0.488832, "process_mem_max_rss": "124088320", "process_out_blocks": "0", "process_user_time": 2.844586}
+[0m01:04:39.505916 [debug] [MainThread]: Command `dbt seed` failed at 01:04:39.505814 after 1.73 seconds
+[0m01:04:39.506305 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111bd7f10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111bd7b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112269710>]}
+[0m01:04:39.506649 [debug] [MainThread]: Flushing usage events
+[0m01:04:40.940057 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:05:48.855445 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1146fbd50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114709b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11471ea50>]}
+
+
+============================== 01:05:48.864231 | 8cdc6acf-cc3d-476f-819a-dcc9a9e6c332 ==============================
+[0m01:05:48.864231 [info ] [MainThread]: Running with dbt=1.10.15
+[0m01:05:48.864886 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'invocation_command': 'dbt ls --resource-type seed', 'static_parser': 'True', 'quiet': 'False', 'indirect_selection': 'eager', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'printer_width': '80', 'cache_selected_only': 'False', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/logs', 'target_path': 'None', 'debug': 'False', 'log_format': 'default', 'warn_error': 'None', 'partial_parse': 'True', 'write_json': 'True', 'use_colors': 'True', 'profiles_dir': '/Users/sadzida/.dbt', 'no_print': 'None'}
+[0m01:05:49.142012 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8cdc6acf-cc3d-476f-819a-dcc9a9e6c332', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1147675d0>]}
+[0m01:05:49.244027 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8cdc6acf-cc3d-476f-819a-dcc9a9e6c332', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111ad0850>]}
+[0m01:05:49.263101 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m01:05:49.447377 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m01:05:49.448442 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m01:05:49.448953 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '8cdc6acf-cc3d-476f-819a-dcc9a9e6c332', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114963a10>]}
+[0m01:05:50.905667 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8cdc6acf-cc3d-476f-819a-dcc9a9e6c332', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114e365d0>]}
+[0m01:05:50.992207 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/manifest.json
+[0m01:05:50.994982 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/semantic_manifest.json
+[0m01:05:51.031449 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8cdc6acf-cc3d-476f-819a-dcc9a9e6c332', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115187e50>]}
+[0m01:05:51.032313 [info ] [MainThread]: Found 2 models, 1 seed, 2 data tests, 468 macros
+[0m01:05:51.032774 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8cdc6acf-cc3d-476f-819a-dcc9a9e6c332', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114fda090>]}
+[0m01:05:51.034187 [info ] [MainThread]: circle_finance_dbt.revenue
+[0m01:05:51.036285 [debug] [MainThread]: Resource report: {"command_name": "list", "command_success": true, "command_wall_clock_time": 2.2603757, "process_in_blocks": "0", "process_kernel_time": 0.384124, "process_mem_max_rss": "129994752", "process_out_blocks": "0", "process_user_time": 3.196803}
+[0m01:05:51.036969 [debug] [MainThread]: Command `dbt ls` succeeded at 01:05:51.036847 after 2.26 seconds
+[0m01:05:51.037446 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114717710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114717f10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115071450>]}
+[0m01:05:51.037916 [debug] [MainThread]: Flushing usage events
+[0m01:05:52.197106 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:06:26.120927 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113cce6d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113d1dd50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113d1e310>]}
+
+
+============================== 01:06:26.125498 | 14533290-2ab4-4450-a880-b560868e361e ==============================
+[0m01:06:26.125498 [info ] [MainThread]: Running with dbt=1.10.15
+[0m01:06:26.126147 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error': 'None', 'fail_fast': 'False', 'log_format': 'default', 'log_cache_events': 'False', 'empty': 'None', 'invocation_command': 'dbt seed', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'version_check': 'True', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/Users/sadzida/.dbt', 'debug': 'False', 'static_parser': 'True', 'write_json': 'True', 'use_colors': 'True', 'target_path': 'None', 'cache_selected_only': 'False', 'log_path': '/Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/logs', 'introspect': 'True', 'no_print': 'None'}
+[0m01:06:26.349868 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '14533290-2ab4-4450-a880-b560868e361e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113d78a10>]}
+[0m01:06:26.407249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '14533290-2ab4-4450-a880-b560868e361e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1111e8750>]}
+[0m01:06:26.409030 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m01:06:26.520306 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m01:06:26.631832 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m01:06:26.632235 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m01:06:26.673829 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '14533290-2ab4-4450-a880-b560868e361e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11420a190>]}
+[0m01:06:26.748136 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/manifest.json
+[0m01:06:26.750469 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/semantic_manifest.json
+[0m01:06:26.768723 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '14533290-2ab4-4450-a880-b560868e361e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11430c090>]}
+[0m01:06:26.769268 [info ] [MainThread]: Found 2 models, 1 seed, 2 data tests, 468 macros
+[0m01:06:26.769675 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '14533290-2ab4-4450-a880-b560868e361e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1140bd350>]}
+[0m01:06:26.771631 [info ] [MainThread]: 
+[0m01:06:26.772165 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m01:06:26.772506 [info ] [MainThread]: 
+[0m01:06:26.773095 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m01:06:26.774183 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_circle_finance'
+[0m01:06:26.858640 [debug] [ThreadPool]: Using duckdb connection "list_circle_finance"
+[0m01:06:26.859085 [debug] [ThreadPool]: On list_circle_finance: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "connection_name": "list_circle_finance"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"circle_finance"'
+    
+  
+  
+[0m01:06:26.859381 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:06:26.932893 [debug] [ThreadPool]: SQL status: OK in 0.073 seconds
+[0m01:06:26.935866 [debug] [ThreadPool]: On list_circle_finance: Close
+[0m01:06:26.936571 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_circle_finance, now create_circle_finance_main)
+[0m01:06:26.937477 [debug] [ThreadPool]: Creating schema "database: "circle_finance"
+schema: "main"
+"
+[0m01:06:26.943694 [debug] [ThreadPool]: Using duckdb connection "create_circle_finance_main"
+[0m01:06:26.944115 [debug] [ThreadPool]: On create_circle_finance_main: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "connection_name": "create_circle_finance_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='circle_finance'
+        and type='sqlite'
+    
+  
+[0m01:06:26.944411 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m01:06:26.947959 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m01:06:26.949315 [debug] [ThreadPool]: Using duckdb connection "create_circle_finance_main"
+[0m01:06:26.949617 [debug] [ThreadPool]: On create_circle_finance_main: BEGIN
+[0m01:06:26.950170 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m01:06:26.950450 [debug] [ThreadPool]: Using duckdb connection "create_circle_finance_main"
+[0m01:06:26.950717 [debug] [ThreadPool]: On create_circle_finance_main: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "connection_name": "create_circle_finance_main"} */
+
+    
+    
+        create schema if not exists "circle_finance"."main"
+    
+[0m01:06:26.955797 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m01:06:26.956949 [debug] [ThreadPool]: On create_circle_finance_main: COMMIT
+[0m01:06:26.957337 [debug] [ThreadPool]: Using duckdb connection "create_circle_finance_main"
+[0m01:06:26.957604 [debug] [ThreadPool]: On create_circle_finance_main: COMMIT
+[0m01:06:26.958221 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m01:06:26.958517 [debug] [ThreadPool]: On create_circle_finance_main: Close
+[0m01:06:26.963183 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_circle_finance_main, now list_circle_finance_main)
+[0m01:06:26.968585 [debug] [ThreadPool]: Using duckdb connection "list_circle_finance_main"
+[0m01:06:26.968963 [debug] [ThreadPool]: On list_circle_finance_main: BEGIN
+[0m01:06:26.969234 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m01:06:26.969900 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m01:06:26.970182 [debug] [ThreadPool]: Using duckdb connection "list_circle_finance_main"
+[0m01:06:26.970460 [debug] [ThreadPool]: On list_circle_finance_main: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "connection_name": "list_circle_finance_main"} */
+select
+      'circle_finance' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'circle_finance'
+  
+[0m01:06:27.009335 [debug] [ThreadPool]: SQL status: OK in 0.039 seconds
+[0m01:06:27.011157 [debug] [ThreadPool]: On list_circle_finance_main: ROLLBACK
+[0m01:06:27.013078 [debug] [ThreadPool]: Failed to rollback 'list_circle_finance_main'
+[0m01:06:27.013475 [debug] [ThreadPool]: On list_circle_finance_main: Close
+[0m01:06:27.014228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '14533290-2ab4-4450-a880-b560868e361e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1140ccbd0>]}
+[0m01:06:27.014895 [debug] [MainThread]: Using duckdb connection "master"
+[0m01:06:27.015189 [debug] [MainThread]: On master: BEGIN
+[0m01:06:27.015446 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:06:27.016107 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m01:06:27.016385 [debug] [MainThread]: On master: COMMIT
+[0m01:06:27.016644 [debug] [MainThread]: Using duckdb connection "master"
+[0m01:06:27.016889 [debug] [MainThread]: On master: COMMIT
+[0m01:06:27.017326 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m01:06:27.017602 [debug] [MainThread]: On master: Close
+[0m01:06:27.021435 [debug] [Thread-1 (]: Began running node seed.circle_finance_dbt.revenue
+[0m01:06:27.022024 [info ] [Thread-1 (]: 1 of 1 START seed file main.revenue ............................................ [RUN]
+[0m01:06:27.022549 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_circle_finance_main, now seed.circle_finance_dbt.revenue)
+[0m01:06:27.022952 [debug] [Thread-1 (]: Began compiling node seed.circle_finance_dbt.revenue
+[0m01:06:27.023313 [debug] [Thread-1 (]: Began executing node seed.circle_finance_dbt.revenue
+[0m01:06:27.052657 [debug] [Thread-1 (]: Using duckdb connection "seed.circle_finance_dbt.revenue"
+[0m01:06:27.053181 [debug] [Thread-1 (]: On seed.circle_finance_dbt.revenue: BEGIN
+[0m01:06:27.053558 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m01:06:27.054570 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m01:06:27.055066 [debug] [Thread-1 (]: Using duckdb connection "seed.circle_finance_dbt.revenue"
+[0m01:06:27.055404 [debug] [Thread-1 (]: On seed.circle_finance_dbt.revenue: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "node_id": "seed.circle_finance_dbt.revenue"} */
+
+    create table "circle_finance"."main"."revenue" (date date,customer_id text,amount integer)
+  
+[0m01:06:27.059675 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m01:06:27.071419 [debug] [Thread-1 (]: Using duckdb connection "seed.circle_finance_dbt.revenue"
+[0m01:06:27.071902 [debug] [Thread-1 (]: On seed.circle_finance_dbt.revenue: 
+          COPY "circle_finance"."main"."revenue" FROM '/Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/data/revenue.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m01:06:27.123106 [debug] [Thread-1 (]: SQL status: OK in 0.051 seconds
+[0m01:06:27.128017 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.circle_finance_dbt.revenue"
+[0m01:06:27.139991 [debug] [Thread-1 (]: On seed.circle_finance_dbt.revenue: COMMIT
+[0m01:06:27.140490 [debug] [Thread-1 (]: Using duckdb connection "seed.circle_finance_dbt.revenue"
+[0m01:06:27.140828 [debug] [Thread-1 (]: On seed.circle_finance_dbt.revenue: COMMIT
+[0m01:06:27.148158 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m01:06:27.151240 [debug] [Thread-1 (]: On seed.circle_finance_dbt.revenue: Close
+[0m01:06:27.153626 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '14533290-2ab4-4450-a880-b560868e361e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113f56410>]}
+[0m01:06:27.154304 [info ] [Thread-1 (]: 1 of 1 OK loaded seed file main.revenue ........................................ [[32mINSERT 4[0m in 0.13s]
+[0m01:06:27.154911 [debug] [Thread-1 (]: Finished running node seed.circle_finance_dbt.revenue
+[0m01:06:27.157030 [debug] [MainThread]: Using duckdb connection "master"
+[0m01:06:27.157475 [debug] [MainThread]: On master: BEGIN
+[0m01:06:27.157812 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m01:06:27.158459 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m01:06:27.158809 [debug] [MainThread]: On master: COMMIT
+[0m01:06:27.159096 [debug] [MainThread]: Using duckdb connection "master"
+[0m01:06:27.159364 [debug] [MainThread]: On master: COMMIT
+[0m01:06:27.159960 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m01:06:27.160310 [debug] [MainThread]: On master: Close
+[0m01:06:27.160867 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:06:27.161224 [debug] [MainThread]: Connection 'seed.circle_finance_dbt.revenue' was properly closed.
+[0m01:06:27.161545 [info ] [MainThread]: 
+[0m01:06:27.161917 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 0.39 seconds (0.39s).
+[0m01:06:27.162601 [debug] [MainThread]: Command end result
+[0m01:06:27.248937 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/manifest.json
+[0m01:06:27.250517 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/semantic_manifest.json
+[0m01:06:27.255909 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/run_results.json
+[0m01:06:27.256324 [info ] [MainThread]: 
+[0m01:06:27.256740 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m01:06:27.257182 [info ] [MainThread]: 
+[0m01:06:27.257620 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m01:06:27.258925 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_success": true, "command_wall_clock_time": 1.2130802, "process_in_blocks": "0", "process_kernel_time": 0.348659, "process_mem_max_rss": "135962624", "process_out_blocks": "0", "process_user_time": 2.083975}
+[0m01:06:27.259538 [debug] [MainThread]: Command `dbt seed` succeeded at 01:06:27.259434 after 1.21 seconds
+[0m01:06:27.260084 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11398d310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f274850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f2dbe90>]}
+[0m01:06:27.260450 [debug] [MainThread]: Flushing usage events
+[0m01:06:28.223480 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:07:40.726226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106a4ff10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106a6a090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106a6a650>]}
+
+
+============================== 01:07:40.730825 | e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb ==============================
+[0m01:07:40.730825 [info ] [MainThread]: Running with dbt=1.10.15
+[0m01:07:40.731438 [debug] [MainThread]: running dbt with arguments {'log_path': '/Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/logs', 'send_anonymous_usage_stats': 'True', 'empty': 'False', 'partial_parse': 'True', 'write_json': 'True', 'version_check': 'True', 'profiles_dir': '/Users/sadzida/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'no_print': 'None', 'debug': 'False', 'introspect': 'True', 'use_experimental_parser': 'False', 'log_format': 'default', 'warn_error': 'None', 'quiet': 'False', 'use_colors': 'True', 'target_path': 'None', 'printer_width': '80'}
+[0m01:07:40.948802 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106ab18d0>]}
+[0m01:07:41.007235 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103ea8950>]}
+[0m01:07:41.008940 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m01:07:41.120698 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m01:07:41.226956 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m01:07:41.227431 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m01:07:41.268250 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106f5d510>]}
+[0m01:07:41.335002 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/manifest.json
+[0m01:07:41.337181 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/semantic_manifest.json
+[0m01:07:41.354059 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106e81fd0>]}
+[0m01:07:41.354569 [info ] [MainThread]: Found 2 models, 1 seed, 2 data tests, 468 macros
+[0m01:07:41.354901 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104bd8510>]}
+[0m01:07:41.357153 [info ] [MainThread]: 
+[0m01:07:41.357718 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m01:07:41.358215 [info ] [MainThread]: 
+[0m01:07:41.358835 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m01:07:41.363737 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_circle_finance'
+[0m01:07:41.423360 [debug] [ThreadPool]: Using duckdb connection "list_circle_finance"
+[0m01:07:41.423813 [debug] [ThreadPool]: On list_circle_finance: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "connection_name": "list_circle_finance"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"circle_finance"'
+    
+  
+  
+[0m01:07:41.424214 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:07:41.443810 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m01:07:41.445270 [debug] [ThreadPool]: On list_circle_finance: Close
+[0m01:07:41.445895 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_circle_finance, now create_circle_finance_main)
+[0m01:07:41.446337 [debug] [ThreadPool]: Creating schema "database: "circle_finance"
+schema: "main"
+"
+[0m01:07:41.452363 [debug] [ThreadPool]: Using duckdb connection "create_circle_finance_main"
+[0m01:07:41.452712 [debug] [ThreadPool]: On create_circle_finance_main: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "connection_name": "create_circle_finance_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='circle_finance'
+        and type='sqlite'
+    
+  
+[0m01:07:41.452987 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m01:07:41.454090 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m01:07:41.455199 [debug] [ThreadPool]: Using duckdb connection "create_circle_finance_main"
+[0m01:07:41.455527 [debug] [ThreadPool]: On create_circle_finance_main: BEGIN
+[0m01:07:41.456073 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m01:07:41.456354 [debug] [ThreadPool]: Using duckdb connection "create_circle_finance_main"
+[0m01:07:41.456623 [debug] [ThreadPool]: On create_circle_finance_main: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "connection_name": "create_circle_finance_main"} */
+
+    
+    
+        create schema if not exists "circle_finance"."main"
+    
+[0m01:07:41.457193 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m01:07:41.457897 [debug] [ThreadPool]: On create_circle_finance_main: COMMIT
+[0m01:07:41.458192 [debug] [ThreadPool]: Using duckdb connection "create_circle_finance_main"
+[0m01:07:41.458455 [debug] [ThreadPool]: On create_circle_finance_main: COMMIT
+[0m01:07:41.458928 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m01:07:41.459200 [debug] [ThreadPool]: On create_circle_finance_main: Close
+[0m01:07:41.460755 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_circle_finance_main, now list_circle_finance_main)
+[0m01:07:41.465780 [debug] [ThreadPool]: Using duckdb connection "list_circle_finance_main"
+[0m01:07:41.466116 [debug] [ThreadPool]: On list_circle_finance_main: BEGIN
+[0m01:07:41.466382 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m01:07:41.467008 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m01:07:41.467291 [debug] [ThreadPool]: Using duckdb connection "list_circle_finance_main"
+[0m01:07:41.467572 [debug] [ThreadPool]: On list_circle_finance_main: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "connection_name": "list_circle_finance_main"} */
+select
+      'circle_finance' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'circle_finance'
+  
+[0m01:07:41.485440 [debug] [ThreadPool]: SQL status: OK in 0.018 seconds
+[0m01:07:41.486998 [debug] [ThreadPool]: On list_circle_finance_main: ROLLBACK
+[0m01:07:41.489184 [debug] [ThreadPool]: Failed to rollback 'list_circle_finance_main'
+[0m01:07:41.489616 [debug] [ThreadPool]: On list_circle_finance_main: Close
+[0m01:07:41.490457 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106acc450>]}
+[0m01:07:41.490883 [debug] [MainThread]: Using duckdb connection "master"
+[0m01:07:41.491151 [debug] [MainThread]: On master: BEGIN
+[0m01:07:41.491402 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:07:41.492059 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m01:07:41.492348 [debug] [MainThread]: On master: COMMIT
+[0m01:07:41.492619 [debug] [MainThread]: Using duckdb connection "master"
+[0m01:07:41.492872 [debug] [MainThread]: On master: COMMIT
+[0m01:07:41.493299 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m01:07:41.493571 [debug] [MainThread]: On master: Close
+[0m01:07:41.497342 [debug] [Thread-1 (]: Began running node model.circle_finance_dbt.stg_revenue
+[0m01:07:41.497988 [info ] [Thread-1 (]: 1 of 2 START sql view model main.stg_revenue ................................... [RUN]
+[0m01:07:41.498538 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_circle_finance_main, now model.circle_finance_dbt.stg_revenue)
+[0m01:07:41.498935 [debug] [Thread-1 (]: Began compiling node model.circle_finance_dbt.stg_revenue
+[0m01:07:41.507294 [debug] [Thread-1 (]: Writing injected SQL for node "model.circle_finance_dbt.stg_revenue"
+[0m01:07:41.509145 [debug] [Thread-1 (]: Began executing node model.circle_finance_dbt.stg_revenue
+[0m01:07:41.543022 [debug] [Thread-1 (]: Writing runtime sql for node "model.circle_finance_dbt.stg_revenue"
+[0m01:07:41.544093 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.stg_revenue"
+[0m01:07:41.544450 [debug] [Thread-1 (]: On model.circle_finance_dbt.stg_revenue: BEGIN
+[0m01:07:41.544763 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m01:07:41.545415 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m01:07:41.545971 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.stg_revenue"
+[0m01:07:41.546495 [debug] [Thread-1 (]: On model.circle_finance_dbt.stg_revenue: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "node_id": "model.circle_finance_dbt.stg_revenue"} */
+
+  
+  create view "circle_finance"."main"."stg_revenue__dbt_tmp" as (
+    select
+    date,
+    customer_id,
+    amount,
+    extract(year from date) as year,
+    extract(month from date) as month
+from "circle_finance"."main"."revenue"
+  );
+
+[0m01:07:41.549621 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m01:07:41.607652 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.stg_revenue"
+[0m01:07:41.608130 [debug] [Thread-1 (]: On model.circle_finance_dbt.stg_revenue: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "node_id": "model.circle_finance_dbt.stg_revenue"} */
+alter view "circle_finance"."main"."stg_revenue__dbt_tmp" rename to "stg_revenue"
+[0m01:07:41.612229 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m01:07:41.621596 [debug] [Thread-1 (]: On model.circle_finance_dbt.stg_revenue: COMMIT
+[0m01:07:41.622265 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.stg_revenue"
+[0m01:07:41.622637 [debug] [Thread-1 (]: On model.circle_finance_dbt.stg_revenue: COMMIT
+[0m01:07:41.625718 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m01:07:41.632012 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.stg_revenue"
+[0m01:07:41.632450 [debug] [Thread-1 (]: On model.circle_finance_dbt.stg_revenue: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "node_id": "model.circle_finance_dbt.stg_revenue"} */
+
+      drop view if exists "circle_finance"."main"."stg_revenue__dbt_backup" cascade
+    
+[0m01:07:41.635245 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m01:07:41.637669 [debug] [Thread-1 (]: On model.circle_finance_dbt.stg_revenue: Close
+[0m01:07:41.639838 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1073fb450>]}
+[0m01:07:41.640728 [info ] [Thread-1 (]: 1 of 2 OK created sql view model main.stg_revenue .............................. [[32mOK[0m in 0.14s]
+[0m01:07:41.641384 [debug] [Thread-1 (]: Finished running node model.circle_finance_dbt.stg_revenue
+[0m01:07:41.642293 [debug] [Thread-1 (]: Began running node model.circle_finance_dbt.fct_monthly_arr
+[0m01:07:41.642751 [info ] [Thread-1 (]: 2 of 2 START sql table model main.fct_monthly_arr .............................. [RUN]
+[0m01:07:41.643215 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.circle_finance_dbt.stg_revenue, now model.circle_finance_dbt.fct_monthly_arr)
+[0m01:07:41.643651 [debug] [Thread-1 (]: Began compiling node model.circle_finance_dbt.fct_monthly_arr
+[0m01:07:41.646980 [debug] [Thread-1 (]: Writing injected SQL for node "model.circle_finance_dbt.fct_monthly_arr"
+[0m01:07:41.647950 [debug] [Thread-1 (]: Began executing node model.circle_finance_dbt.fct_monthly_arr
+[0m01:07:41.670646 [debug] [Thread-1 (]: Writing runtime sql for node "model.circle_finance_dbt.fct_monthly_arr"
+[0m01:07:41.671774 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.fct_monthly_arr"
+[0m01:07:41.672176 [debug] [Thread-1 (]: On model.circle_finance_dbt.fct_monthly_arr: BEGIN
+[0m01:07:41.672497 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m01:07:41.673236 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m01:07:41.673611 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.fct_monthly_arr"
+[0m01:07:41.673955 [debug] [Thread-1 (]: On model.circle_finance_dbt.fct_monthly_arr: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "node_id": "model.circle_finance_dbt.fct_monthly_arr"} */
+
+  
+    
+    
+
+    create  table
+      "circle_finance"."main"."fct_monthly_arr__dbt_tmp"
+  
+    as (
+      
+
+with monthly_revenue as (
+    select
+        date,
+        date_trunc('month', date) as month_start,
+        sum(amount) as monthly_revenue
+    from "circle_finance"."main"."stg_revenue"
+    group by date, month_start
+)
+
+select
+    month_start,
+    monthly_revenue,
+    monthly_revenue * 12 as arr
+from monthly_revenue
+order by month_start
+    );
+  
+  
+[0m01:07:41.703462 [debug] [Thread-1 (]: SQL status: OK in 0.029 seconds
+[0m01:07:41.706716 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.fct_monthly_arr"
+[0m01:07:41.707129 [debug] [Thread-1 (]: On model.circle_finance_dbt.fct_monthly_arr: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "node_id": "model.circle_finance_dbt.fct_monthly_arr"} */
+alter table "circle_finance"."main"."fct_monthly_arr__dbt_tmp" rename to "fct_monthly_arr"
+[0m01:07:41.709751 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m01:07:41.714100 [debug] [Thread-1 (]: On model.circle_finance_dbt.fct_monthly_arr: COMMIT
+[0m01:07:41.714493 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.fct_monthly_arr"
+[0m01:07:41.714809 [debug] [Thread-1 (]: On model.circle_finance_dbt.fct_monthly_arr: COMMIT
+[0m01:07:41.716398 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m01:07:41.718655 [debug] [Thread-1 (]: Using duckdb connection "model.circle_finance_dbt.fct_monthly_arr"
+[0m01:07:41.719012 [debug] [Thread-1 (]: On model.circle_finance_dbt.fct_monthly_arr: /* {"app": "dbt", "dbt_version": "1.10.15", "profile_name": "circle_finance_profile", "target_name": "dev", "node_id": "model.circle_finance_dbt.fct_monthly_arr"} */
+
+      drop table if exists "circle_finance"."main"."fct_monthly_arr__dbt_backup" cascade
+    
+[0m01:07:41.719652 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m01:07:41.720781 [debug] [Thread-1 (]: On model.circle_finance_dbt.fct_monthly_arr: Close
+[0m01:07:41.721318 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88f5c7c-d046-4017-bd9a-72f1ed6c9fcb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1063d24d0>]}
+[0m01:07:41.721868 [info ] [Thread-1 (]: 2 of 2 OK created sql table model main.fct_monthly_arr ......................... [[32mOK[0m in 0.08s]
+[0m01:07:41.722479 [debug] [Thread-1 (]: Finished running node model.circle_finance_dbt.fct_monthly_arr
+[0m01:07:41.724118 [debug] [MainThread]: Using duckdb connection "master"
+[0m01:07:41.724534 [debug] [MainThread]: On master: BEGIN
+[0m01:07:41.724825 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m01:07:41.725552 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m01:07:41.725849 [debug] [MainThread]: On master: COMMIT
+[0m01:07:41.726119 [debug] [MainThread]: Using duckdb connection "master"
+[0m01:07:41.726372 [debug] [MainThread]: On master: COMMIT
+[0m01:07:41.726896 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m01:07:41.727187 [debug] [MainThread]: On master: Close
+[0m01:07:41.727576 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:07:41.727830 [debug] [MainThread]: Connection 'model.circle_finance_dbt.fct_monthly_arr' was properly closed.
+[0m01:07:41.728126 [info ] [MainThread]: 
+[0m01:07:41.728451 [info ] [MainThread]: Finished running 1 table model, 1 view model in 0 hours 0 minutes and 0.37 seconds (0.37s).
+[0m01:07:41.729241 [debug] [MainThread]: Command end result
+[0m01:07:41.752238 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/manifest.json
+[0m01:07:41.754000 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/semantic_manifest.json
+[0m01:07:41.760355 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/sadzida/Desktop/Master DAT/Semester_1/Internships/Circle/circle_finance_dbt/target/run_results.json
+[0m01:07:41.760778 [info ] [MainThread]: 
+[0m01:07:41.761231 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m01:07:41.761544 [info ] [MainThread]: 
+[0m01:07:41.762024 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m01:07:41.763510 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.1110902, "process_in_blocks": "0", "process_kernel_time": 0.323485, "process_mem_max_rss": "133931008", "process_out_blocks": "0", "process_user_time": 2.13116}
+[0m01:07:41.764025 [debug] [MainThread]: Command `dbt run` succeeded at 01:07:41.763931 after 1.11 seconds
+[0m01:07:41.764380 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x101f97d10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x101f30290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10206bd10>]}
+[0m01:07:41.764711 [debug] [MainThread]: Flushing usage events
+[0m01:07:42.672553 [debug] [MainThread]: An error was encountered while trying to flush usage events

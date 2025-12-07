@@ -4,7 +4,14 @@ config-version: 2
 
 profile: 'circle_finance_profile'
 
+model-paths: ["models"]
+seed-paths: ["data"]
+
 models:
   circle_finance_dbt:
     +materialized: view
+
+seeds:
+  circle_finance_dbt:
+    +quote_columns: false
 
